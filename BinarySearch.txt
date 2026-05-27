@@ -1,0 +1,15 @@
+Question Numbers:
+Based on target and its position:
+704
+35
+744
+
+First and Last Occurences Based:
+34,2089,No of 1's in binary array(descending order),1337
+
+Applications of Binary Search
+69
+367
+278
+374
+441
