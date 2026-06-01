@@ -13,3 +13,6 @@ Applications of Binary Search
 278
 374
 441
+
+Rotated sorted array
+search target--33
